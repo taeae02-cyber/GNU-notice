@@ -1768,7 +1768,9 @@
       "college": "건설환경공과대학",
       "url": "https://www.gnu.ac.kr/im/na/ntt/selectNttList.do?mi=4620&bbsId=1840",
       "default_category": null,
-      "aliases": []
+      "aliases": [],
+      "disabled": true,
+      "disabled_reason": "로그인 필요"
     },
     {
       "id": "im-1844",
